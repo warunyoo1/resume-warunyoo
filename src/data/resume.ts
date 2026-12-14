@@ -138,9 +138,11 @@ export const resume: Resume = {
     },
     {
       id: 'manus',
-      title: 'Manus',
+      title: 'Manus Skill',
+      previewImageUrl: '/projects/manus.png',
+      url: 'https://app.manus-skill.com/',
       category: 'ระบบบริหารงาน · งานฟรีแลนซ์',
-      description: 'พัฒนาระบบบริหารจัดการงานและโปรเจกต์ Manus',
+      description: 'พัฒนาระบบจัดการงานและโปรเจกต์ ให้ทีมค้นหาโปรเจกต์ บันทึกรายการโปรด และติดตามความคืบหน้าได้ในหน้าเดียว',
       tools: [],
       preview: 'interface',
     },

@@ -45,6 +45,13 @@ export function Projects() {
                   )}
                 </div>
                 <p className="item-description">{project.description}</p>
+                {project.url && !project.details && (
+                  <Button asChild variant="glass" className="project-details-button">
+                    <a href={project.url} target="_blank" rel="noopener noreferrer">
+                      เปิดระบบ <ArrowUpRight size={16} aria-hidden="true" />
+                    </a>
+                  </Button>
+                )}
                 {project.details && (
                   <Button
                     variant="glass"

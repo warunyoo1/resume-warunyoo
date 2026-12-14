@@ -75,7 +75,13 @@ export function ProjectScreenshot({ imageUrl, title }: ProjectArtworkProps) {
   return (
     <div ref={container} className="project-artwork project-screenshot">
       <span className="project-screenshot-shadow" aria-hidden="true" />
-      <div className="project-screenshot-float">
+      <a
+        className="project-screenshot-float"
+        href={imageUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={`ดูภาพเต็มของ ${title} ในแท็บใหม่`}
+      >
         <img
           src={imageUrl}
           alt={`หน้าเว็บไซต์ ${title}`}
@@ -84,7 +90,7 @@ export function ProjectScreenshot({ imageUrl, title }: ProjectArtworkProps) {
           loading="lazy"
           decoding="async"
         />
-      </div>
+      </a>
     </div>
   );
 }
